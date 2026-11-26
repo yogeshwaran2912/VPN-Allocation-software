@@ -1,0 +1,5 @@
+PySide6==6.12.0
+openpyxl==3.1.5
+pyinstaller==6.22.3
+pytest==9.2.0
+libsql==0.1.11

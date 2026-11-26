@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100D1B">
+  <title>VPN Allocation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="stars"></div>
+  <div id="topwrap">
+    <header id="top">
+      <button id="back" class="icon-btn hidden" aria-label="Back">‹</button>
+      <img src="logo.png" alt="" class="logo">
+      <div class="brand">
+        <div class="brand-name">Advantage Pro</div>
+        <div id="top-title" class="brand-sub">VPN Allocation</div>
+      </div>
+      <span id="net" class="net hidden">Offline</span>
+      <button id="search-btn" class="icon-btn search-btn hidden" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      <div id="clock" class="clock hidden"><b id="clock-time"></b><span id="clock-date"></span></div>
+    </header>
+    <!-- Main menu at the top (user request), right under the title bar -->
+    <nav id="tabs" class="hidden">
+      <button data-tab="home"><span class="ti">⌂</span>Home</button>
+      <button data-tab="book"><span class="ti">＋</span>Book</button>
+      <button data-tab="list"><span class="ti">☰</span>Bookings</button>
+      <button data-tab="machines"><span class="ti">▦</span>Machines</button>
+      <button data-tab="more"><span class="ti">⋯</span>More</button>
+    </nav>
+  </div>
+  <main id="view"></main>
+  <div id="toast"></div>
+  <div id="sheet" class="hidden"></div>
+  <script src="db.js"></script>
+  <script src="rules.js"></script>
+  <script src="data.js"></script>
+  <script src="xlsx.js"></script>
+  <script src="app.js"></script>
+  <script src="screens_main.js"></script>
+  <script src="screens_manage.js"></script>
+  <script src="screens_more.js"></script>
+</body>
+</html>
